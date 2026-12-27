@@ -8,7 +8,8 @@ Member of [`@openrattleorg`](https://github.com/openrattleorg) (`core-maintainer
 ### 🔧 Open-Source Highlights
 
 - **[`openrattleorg/rattle`](https://github.com/openrattleorg/rattle)** — **`core-maintainers`** member
-  - **8 merged PRs** across Rust systems hardening, security guards, LSP, UI/PWA, image parsing, compression, cloud/SigV4, and runtime tooling:
+  - **9 merged PRs** across Rust systems hardening, security guards, LSP, UI/PWA, mail/SMTP/CSV/OpenID, image parsing, compression, cloud/SigV4, and runtime tooling:
+    - [`#2120`](https://github.com/openrattleorg/rattle/pull/2120) — Harden mail headers/SMTP, CSV formula guard, SASL NUL & OpenID
     - [`#2122`](https://github.com/openrattleorg/rattle/pull/2122) — Isolate scoped PWA caches from legacy activators
     - [`#2121`](https://github.com/openrattleorg/rattle/pull/2121) — Retry interrupted reads (`EINTR`) in LSP frame bodies
     - [`#1901`](https://github.com/openrattleorg/rattle/pull/1901) — Harden cloud endpoints, SigV4 headers & serverless events
